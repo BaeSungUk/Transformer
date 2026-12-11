@@ -1,4 +1,6 @@
-# BERT 미니 프로젝트: 칭찬처럼 보이는 비꼼 탐지
+# BERT 아이러니 탐지
+
+**팀 과제** · 영어 문장의 아이러니를 탐지하고 TF-IDF 기준 모델과 BERT를 비교한 자연어 처리 실험
 
 영어 SNS 문장이 아이러니인지 분류하는 NLP 프로젝트입니다.
 선정한 `google-bert/bert-base-uncased`를 그대로 Fine-tuning합니다.
